@@ -1,10 +1,12 @@
 {
-  "versionCode": 49,
-  "versionName": "1.42.0",
-  "url": "https://mackxin.github.io/riderdesk-update/riderdesk-v1.42.0.apk",
+  "versionCode": 50,
+  "versionName": "1.43.0",
+  "url": "https://mackxin.github.io/riderdesk-update/riderdesk-v1.43.0.apk",
   "notes": [
-    "跑单计时暂停后再开始，首页直接显示「之前已跑」与「今日合计」，不用再心算累加",
-    "跑单中的实时时薪改按今日累计工时算，和记跑单时自动带出的工时一致"
+    "修好边跑边记跑单漏当前段工时，正在计时的时长会一并带进表单，和首页今日合计同口径",
+    "精简重复入口：记一笔面板去掉记账/计算器，首页搜索胶囊换成直达异常单",
+    "数据页选月新增看完整月报，三处导出统一全量报表与分享图命名",
+    "帮助页补清异常单参考扣款与平台对账口径；修好首页常用胶囊被浮动按钮压住"
   ],
   "sizeBytes": 2962022
 }
