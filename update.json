@@ -1,12 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "1.41.0",
-  "url": "https://mackxin.github.io/riderdesk-update/riderdesk-v1.41.0.apk",
+  "versionCode": 49,
+  "versionName": "1.42.0",
+  "url": "https://mackxin.github.io/riderdesk-update/riderdesk-v1.42.0.apk",
   "notes": [
-    "电池循环改按累计放电量算：放完一个满电容量才记 1 次，不再是充一次算一次",
-    "随手补电不再白扣寿命：90% 充到 100% 只算 0.1 次循环",
-    "电池详情新增「等效循环 · 已用」和口径说明，剩余循环保留 1 位小数",
-    "修好弹窗里键盘收不掉：点完成、点空白、点收起键盘、按返回键都能收"
+    "跑单计时暂停后再开始，首页直接显示「之前已跑」与「今日合计」，不用再心算累加",
+    "跑单中的实时时薪改按今日累计工时算，和记跑单时自动带出的工时一致"
   ],
-  "sizeBytes": 2962018
+  "sizeBytes": 2962022
 }
